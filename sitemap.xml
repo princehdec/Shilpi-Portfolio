@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://thedesignfairy.in/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://thedesignfairy.in/master-bedroom-fluted-wood-vray-render.jpeg</image:loc>
+      <image:title>Master bedroom with fluted teak panels — V-Ray render</image:title>
+      <image:caption>Photoreal V-Ray render of a master bedroom with fluted wood and upholstered headboard, by Shilpi Sharma, interior designer in Lucknow.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://thedesignfairy.in/bedroom-sage-arches-vray-render.jpeg</image:loc>
+      <image:title>Bedroom with sage arched feature wall</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thedesignfairy.in/bedroom-blue-marble-vray-render.jpeg</image:loc>
+      <image:title>Bedroom with blue marble accent wall</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thedesignfairy.in/open-kitchen-lattice-vray-render.jpeg</image:loc>
+      <image:title>Open kitchen with lattice divider — V-Ray render</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thedesignfairy.in/cafe-chi-tha-visto-vray-render.jpeg</image:loc>
+      <image:title>Chi Tha Visto café interior — commercial V-Ray render</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://thedesignfairy.in/bathroom-render-view.png</image:loc>
+      <image:title>Warm stone bathroom with terrazzo wall and walnut vanity</image:title>
+    </image:image>
+  </url>
+</urlset>

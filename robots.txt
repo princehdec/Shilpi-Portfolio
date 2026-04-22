@@ -1,0 +1,8 @@
+# robots.txt for thedesignfairy.in
+# Allow all search engines to crawl everything.
+
+User-agent: *
+Allow: /
+
+# Tell crawlers where to find the sitemap.
+Sitemap: https://thedesignfairy.in/sitemap.xml
