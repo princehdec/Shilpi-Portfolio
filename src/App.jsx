@@ -99,7 +99,7 @@ export default function App() {
           <div className="hero-frame">
             <div className="hero-frame-inner">
               <img
-                src="master-bedroom-fluted-wood-vray-render.jpeg"
+                src="master-bedroom-fluted-wood-vray-render.webp"
                 alt="Master bedroom with fluted teak panels and upholstered headboard — V-Ray render by Shilpi Sharma"
               />
             </div>
@@ -230,7 +230,7 @@ export default function App() {
           <div className="about-img reveal">
             <div className="about-img-inner">
               <img
-                src="bedroom-blue-marble-vray-render.jpeg"
+                src="bedroom-blue-marble-vray-render.webp"
                 alt="Bedroom with blue marble accent wall — V-Ray render by Shilpi Sharma"
               />
             </div>
@@ -307,7 +307,7 @@ export default function App() {
             <div className="proc-visual">
               <div className="proc-img">
                 <img
-                  src="bedroom-one-point-perspective.png"
+                  src="bedroom-one-point-perspective.webp"
                   alt="Hand perspective sketch"
                   loading="lazy"
                 />
@@ -328,7 +328,7 @@ export default function App() {
             <div className="proc-visual">
               <div className="proc-img">
                 <img
-                  src="house-layout.png"
+                  src="house-layout.webp"
                   alt="AutoCAD floor plan"
                   loading="lazy"
                 />
@@ -349,7 +349,7 @@ export default function App() {
             <div className="proc-visual">
               <div className="proc-img">
                 <img
-                  src="living-max.png"
+                  src="living-max.webp"
                   alt="3ds Max viewport"
                   loading="lazy"
                 />
@@ -370,7 +370,7 @@ export default function App() {
             <div className="proc-visual">
               <div className="proc-img">
                 <img
-                  src="master-bedroom-fluted-wood-vray-render.jpeg"
+                  src="master-bedroom-fluted-wood-vray-render.webp"
                   alt="V-Ray render"
                   loading="lazy"
                 />
@@ -391,7 +391,7 @@ export default function App() {
             <div className="proc-visual">
               <div className="proc-img">
                 <img
-                  src="cafe-chi-tha-visto-vray-render.jpeg"
+                  src="cafe-chi-tha-visto-vray-render.webp"
                   alt="Commercial interior walkthrough"
                   loading="lazy"
                 />
@@ -477,7 +477,7 @@ export default function App() {
             data-title="The Fluted Retreat · Master Bedroom"
           >
             <img
-              src="master-bedroom-fluted-wood-vray-render.jpeg"
+              src="master-bedroom-fluted-wood-vray-render.webp"
               alt="Master bedroom with fluted wood and upholstered headboard"
               loading="lazy"
             />
@@ -496,7 +496,7 @@ export default function App() {
             data-title="Warm Stone Bathroom · V-Ray Render"
           >
             <img
-              src="bathroom-render-view.png"
+              src="bathroom-render-view.webp"
               alt="Warm stone bathroom with walk-in shower and terrazzo wall"
               loading="lazy"
             />
@@ -515,7 +515,7 @@ export default function App() {
             data-title="Arches in Sage · Guest Bedroom"
           >
             <img
-              src="bedroom-sage-arches-vray-render.jpeg"
+              src="bedroom-sage-arches-vray-render.webp"
               alt="Bedroom with sage arches feature wall"
               loading="lazy"
             />
@@ -530,7 +530,7 @@ export default function App() {
             data-title="Marble &amp; Teak Bedroom"
           >
             <img
-              src="bedroom-blue-marble-vray-render.jpeg"
+              src="bedroom-blue-marble-vray-render.webp"
               alt="Bedroom with blue marble accent wall"
               loading="lazy"
             />
@@ -545,7 +545,7 @@ export default function App() {
             data-title="Open Kitchen · Lattice Divider"
           >
             <img
-              src="open-kitchen-lattice-vray-render.jpeg"
+              src="open-kitchen-lattice-vray-render.webp"
               alt="Open kitchen with lattice divider"
               loading="lazy"
             />
@@ -560,7 +560,7 @@ export default function App() {
             data-title="Chi Tha Visto — Café Concept"
           >
             <img
-              src="cafe-chi-tha-visto-vray-render.jpeg"
+              src="cafe-chi-tha-visto-vray-render.webp"
               alt="Café with arched windows and blue velvet seating"
               loading="lazy"
             />
@@ -579,7 +579,7 @@ export default function App() {
             data-title="Classical Living Room · 3ds Max + V-Ray"
           >
             <img
-              src="render-living.png"
+              src="render-living.webp"
               alt="Classical blue living room with molding and framed art"
               loading="lazy"
             />
@@ -618,13 +618,13 @@ export default function App() {
             <div className="ba" data-ba>
               <img
                 className="ba-before"
-                src="bathroom-floor-plan.png"
+                src="bathroom-floor-plan.webp"
                 alt="Bathroom floor plan"
                 loading="lazy"
               />
               <img
                 className="ba-after"
-                src="bathroom-render-view.png"
+                src="bathroom-render-view.webp"
                 alt="Bathroom render"
                 loading="lazy"
               />
@@ -645,13 +645,13 @@ export default function App() {
             <div className="ba" data-ba>
               <img
                 className="ba-before"
-                src="bedroom-layout-autocad.png"
+                src="bedroom-layout-autocad.webp"
                 alt="Bedroom layout plan"
                 loading="lazy"
               />
               <img
                 className="ba-after"
-                src="master-bedroom-fluted-wood-vray-render.jpeg"
+                src="master-bedroom-fluted-wood-vray-render.webp"
                 alt="Bedroom render"
                 loading="lazy"
               />
@@ -672,13 +672,13 @@ export default function App() {
             <div className="ba" data-ba>
               <img
                 className="ba-before"
-                src="kitchen-layout.png"
+                src="kitchen-layout.webp"
                 alt="Kitchen floor plan"
                 loading="lazy"
               />
               <img
                 className="ba-after"
-                src="open-kitchen-lattice-vray-render.jpeg"
+                src="open-kitchen-lattice-vray-render.webp"
                 alt="Kitchen render"
                 loading="lazy"
               />
@@ -736,7 +736,7 @@ export default function App() {
             data-title="Master Bedroom · The Fluted Retreat"
           >
             <img
-              src="master-bedroom-fluted-wood-vray-render.jpeg"
+              src="master-bedroom-fluted-wood-vray-render.webp"
               alt="Fluted wood master bedroom"
             />
             <div className="cap">
@@ -750,7 +750,7 @@ export default function App() {
             data-title="Sage Arches Guest Bedroom"
           >
             <img
-              src="bedroom-sage-arches-vray-render.jpeg"
+              src="bedroom-sage-arches-vray-render.webp"
               loading="lazy"
               alt="Sage arches bedroom"
             />
@@ -765,7 +765,7 @@ export default function App() {
             data-title="Marble &amp; Teak Bedroom"
           >
             <img
-              src="bedroom-blue-marble-vray-render.jpeg"
+              src="bedroom-blue-marble-vray-render.webp"
               alt="Marble accent bedroom"
             />
             <div className="cap">
@@ -779,7 +779,7 @@ export default function App() {
             data-title="Master Suite · SketchUp Concept"
           >
             <img
-              src="bedroom.png"
+              src="bedroom.webp"
               loading="lazy"
               alt="Master suite with orange sofa and bed"
             />
@@ -794,7 +794,7 @@ export default function App() {
             data-title="Bedroom &amp; Lounge Combination"
           >
             <img
-              src="bedroom-1.png"
+              src="bedroom-1.webp"
               loading="lazy"
               alt="Bedroom with lounge area"
             />
@@ -809,7 +809,7 @@ export default function App() {
             data-title="Bedroom Suite with Living Area"
           >
             <img
-              src="bedroom-living.png"
+              src="bedroom-living.webp"
               loading="lazy"
               alt="Bedroom suite with living"
             />
@@ -826,7 +826,7 @@ export default function App() {
             data-title="Classical Living Room · Rendered"
           >
             <img
-              src="render-living.png"
+              src="render-living.webp"
               loading="lazy"
               alt="Classical navy living room"
             />
@@ -841,7 +841,7 @@ export default function App() {
             data-title="Living Room · 3ds Max Viewport"
           >
             <img
-              src="living-max.png"
+              src="living-max.webp"
               loading="lazy"
               alt="Living room in 3ds Max"
             />
@@ -856,7 +856,7 @@ export default function App() {
             data-title="Contemporary Living · SketchUp"
           >
             <img
-              src="living-room.png"
+              src="living-room.webp"
               loading="lazy"
               alt="Living room with TV unit and chandelier"
             />
@@ -871,7 +871,7 @@ export default function App() {
             data-title="Living Room with Feature TV Wall"
           >
             <img
-              src="living-tv-unit.png"
+              src="living-tv-unit.webp"
               loading="lazy"
               alt="Living room TV unit"
             />
@@ -885,7 +885,7 @@ export default function App() {
             data-lightbox="living.png"
             data-title="Living Room Concept"
           >
-            <img src="living.png" loading="lazy" alt="Living room concept" />
+            <img src="living.webp" loading="lazy" alt="Living room concept" />
             <div className="cap">
               <span className="tag">Living · SketchUp</span>Living Concept
             </div>
@@ -897,7 +897,7 @@ export default function App() {
             data-title="Decorative False Ceiling Detail"
           >
             <img
-              src="living-room-ceiling.png"
+              src="living-room-ceiling.webp"
               loading="lazy"
               alt="Decorative false ceiling"
             />
@@ -914,7 +914,7 @@ export default function App() {
             data-title="Open Kitchen · Lattice Divider"
           >
             <img
-              src="open-kitchen-lattice-vray-render.jpeg"
+              src="open-kitchen-lattice-vray-render.webp"
               loading="lazy"
               alt="Open kitchen"
             />
@@ -929,7 +929,7 @@ export default function App() {
             data-title="Modular Kitchen · Garden View"
           >
             <img
-              src="modular-kitchen.png"
+              src="modular-kitchen.webp"
               loading="lazy"
               alt="Modular kitchen with garden view"
             />
@@ -944,7 +944,7 @@ export default function App() {
             data-title="Modular Kitchen · Breakfast Counter"
           >
             <img
-              src="modular-kitchen-breakfast-counter.png"
+              src="modular-kitchen-breakfast-counter.webp"
               loading="lazy"
               alt="Modular kitchen breakfast counter"
             />
@@ -959,7 +959,7 @@ export default function App() {
             data-title="Kitchen &amp; Dining Open Plan"
           >
             <img
-              src="kitchen-with-dinning-area.png"
+              src="kitchen-with-dinning-area.webp"
               loading="lazy"
               alt="Kitchen and dining area"
             />
@@ -974,7 +974,7 @@ export default function App() {
             data-title="Kitchen · SketchUp Working Model"
           >
             <img
-              src="sketchup-kitchen-process-model.jpeg"
+              src="sketchup-kitchen-process-model.webp"
               loading="lazy"
               alt="SketchUp kitchen model"
             />
@@ -991,7 +991,7 @@ export default function App() {
             data-title="Warm Bathroom Corridor · V-Ray"
           >
             <img
-              src="bathroom-render.png"
+              src="bathroom-render.webp"
               loading="lazy"
               alt="Warm bathroom corridor"
             />
@@ -1006,7 +1006,7 @@ export default function App() {
             data-title="Warm Stone Bathroom · V-Ray"
           >
             <img
-              src="bathroom-render-view.png"
+              src="bathroom-render-view.webp"
               loading="lazy"
               alt="Warm stone bathroom"
             />
@@ -1021,7 +1021,7 @@ export default function App() {
             data-title="Bathroom · SketchUp Concept"
           >
             <img
-              src="sketchup-bathroom.png"
+              src="sketchup-bathroom.webp"
               loading="lazy"
               alt="SketchUp bathroom concept"
             />
@@ -1039,7 +1039,7 @@ export default function App() {
             data-title="Chi Tha Visto — Café Interior"
           >
             <img
-              src="cafe-chi-tha-visto-vray-render.jpeg"
+              src="cafe-chi-tha-visto-vray-render.webp"
               loading="lazy"
               alt="Café interior"
             />
@@ -1053,7 +1053,7 @@ export default function App() {
             data-lightbox="mall.png"
             data-title="Mall Entrance · Concept Render"
           >
-            <img src="mall.png" loading="lazy" alt="Mall entrance" />
+            <img src="mall.webp" loading="lazy" alt="Mall entrance" />
             <div className="cap">
               <span className="tag">Commercial · SketchUp</span>Mall Entrance
             </div>
@@ -1064,7 +1064,7 @@ export default function App() {
             data-lightbox="mall-1.png"
             data-title="Mall Frontage · Plaza View"
           >
-            <img src="mall-1.png" loading="lazy" alt="Mall plaza view" />
+            <img src="mall-1.webp" loading="lazy" alt="Mall plaza view" />
             <div className="cap">
               <span className="tag">Commercial · SketchUp</span>Plaza Frontage
             </div>
@@ -1076,7 +1076,7 @@ export default function App() {
             data-title="Mall · Site Plan Perspective"
           >
             <img
-              src="mall2.png"
+              src="mall2.webp"
               loading="lazy"
               alt="Mall site plan perspective"
             />
@@ -1093,7 +1093,7 @@ export default function App() {
             data-title="Modern Residence · Exterior"
           >
             <img
-              src="full-residential-house.png"
+              src="full-residential-house.webp"
               loading="lazy"
               alt="Modern 3-story residence"
             />
@@ -1108,7 +1108,7 @@ export default function App() {
             data-title="Narrow-Lot Row House · Exterior"
           >
             <img
-              src="exterior-house-plan.png"
+              src="exterior-house-plan.webp"
               loading="lazy"
               alt="Narrow-lot row house"
             />
@@ -1123,7 +1123,7 @@ export default function App() {
             data-title="Narrow-Lot Row House · Alt View"
           >
             <img
-              src="exterior-house-plan-1.png"
+              src="exterior-house-plan-1.webp"
               loading="lazy"
               alt="Row house alternate view"
             />
@@ -1138,7 +1138,7 @@ export default function App() {
             data-title="Compact Patio House"
           >
             <img
-              src="complete-house.png"
+              src="complete-house.webp"
               loading="lazy"
               alt="Compact patio house"
             />
@@ -1153,7 +1153,7 @@ export default function App() {
             data-title="Compact Patio House · Variant"
           >
             <img
-              src="complete-house-variant.png"
+              src="complete-house-variant.webp"
               loading="lazy"
               alt="Patio house variant"
             />
@@ -1169,7 +1169,7 @@ export default function App() {
             data-title="Compact Patio House · Two-Storey"
           >
             <img
-              src="complete-house-plan-2.png"
+              src="complete-house-plan-2.webp"
               loading="lazy"
               alt="Two-storey compact house"
             />
@@ -1184,7 +1184,7 @@ export default function App() {
             data-title="Residence · Isometric"
           >
             <img
-              src="isometric-house.png"
+              src="isometric-house.webp"
               loading="lazy"
               alt="Isometric house"
             />
@@ -1201,7 +1201,7 @@ export default function App() {
             data-title="Wardrobe Unit · 3ds Max"
           >
             <img
-              src="max-wardobe.png"
+              src="max-wardobe.webp"
               loading="lazy"
               alt="Wardrobe unit 3ds Max"
             />
@@ -1304,7 +1304,7 @@ export default function App() {
             data-lightbox="house-layout.png"
             data-title="Residential Floor Plan"
           >
-            <img src="house-layout.png" loading="lazy" alt="House floor plan" />
+            <img src="house-layout.webp" loading="lazy" alt="House floor plan" />
             <div className="cap">
               <span className="tag">Plan · AutoCAD</span>House Layout
             </div>
@@ -1315,7 +1315,7 @@ export default function App() {
             data-title="Residential Floor Plan · Variant"
           >
             <img
-              src="house-layout-2.png"
+              src="house-layout-2.webp"
               loading="lazy"
               alt="House floor plan variant"
             />
@@ -1329,7 +1329,7 @@ export default function App() {
             data-title="House — Plan &amp; Elevation"
           >
             <img
-              src="house-layout-front-elevation.png"
+              src="house-layout-front-elevation.webp"
               loading="lazy"
               alt="House layout and elevation"
             />
@@ -1343,7 +1343,7 @@ export default function App() {
             data-title="Two-Floor House Plan"
           >
             <img
-              src="house-plan-2-floor.png"
+              src="house-plan-2-floor.webp"
               loading="lazy"
               alt="Two-floor house plan"
             />
@@ -1357,7 +1357,7 @@ export default function App() {
             data-title="Front House Elevation"
           >
             <img
-              src="front-house-elevation.png"
+              src="front-house-elevation.webp"
               loading="lazy"
               alt="Front elevation"
             />
@@ -1371,7 +1371,7 @@ export default function App() {
             data-title="First Floor Elevation"
           >
             <img
-              src="first-floor-elevation.png"
+              src="first-floor-elevation.webp"
               loading="lazy"
               alt="First floor elevation"
             />
@@ -1385,7 +1385,7 @@ export default function App() {
             data-title="Second Floor Elevation"
           >
             <img
-              src="second-floor-elevation.png"
+              src="second-floor-elevation.webp"
               loading="lazy"
               alt="Second floor elevation"
             />
@@ -1400,7 +1400,7 @@ export default function App() {
             data-title="Bathroom Floor Plan"
           >
             <img
-              src="bathroom-floor-plan.png"
+              src="bathroom-floor-plan.webp"
               loading="lazy"
               alt="Bathroom floor plan"
             />
@@ -1414,7 +1414,7 @@ export default function App() {
             data-title="Bathroom Layout"
           >
             <img
-              src="bathroom-layout.png"
+              src="bathroom-layout.webp"
               loading="lazy"
               alt="Bathroom layout"
             />
@@ -1428,7 +1428,7 @@ export default function App() {
             data-title="Bathroom — Plumbing"
           >
             <img
-              src="bathroom-layout-plumbing.png"
+              src="bathroom-layout-plumbing.webp"
               loading="lazy"
               alt="Bathroom plumbing"
             />
@@ -1443,7 +1443,7 @@ export default function App() {
             data-title="Bedroom Elevation"
           >
             <img
-              src="bedroom-elevation.png"
+              src="bedroom-elevation.webp"
               loading="lazy"
               alt="Bedroom elevation"
             />
@@ -1456,7 +1456,7 @@ export default function App() {
             data-lightbox="bed-isometric.png"
             data-title="Bed — Isometric"
           >
-            <img src="bed-isometric.png" loading="lazy" alt="Bed isometric" />
+            <img src="bed-isometric.webp" loading="lazy" alt="Bed isometric" />
             <div className="cap">
               <span className="tag">Isometric · AutoCAD</span>Bed Unit
             </div>
@@ -1467,7 +1467,7 @@ export default function App() {
             data-title="Bedroom Layout"
           >
             <img
-              src="bedroom-layout-autocad.png"
+              src="bedroom-layout-autocad.webp"
               loading="lazy"
               alt="Bedroom layout"
             />
@@ -1481,7 +1481,7 @@ export default function App() {
             data-title="Bedroom · One-Point Perspective"
           >
             <img
-              src="bedroom-one-point-perspective.png"
+              src="bedroom-one-point-perspective.webp"
               loading="lazy"
               alt="Bedroom perspective"
             />
@@ -1494,7 +1494,7 @@ export default function App() {
             data-lightbox="2d-bed.png"
             data-title="Bed · 2D Drawing"
           >
-            <img src="2d-bed.png" loading="lazy" alt="2D bed drawing" />
+            <img src="2d-bed.webp" loading="lazy" alt="2D bed drawing" />
             <div className="cap">
               <span className="tag">2D · AutoCAD</span>Bed Detail
             </div>
@@ -1505,7 +1505,7 @@ export default function App() {
             data-lightbox="kitchen-layout.png"
             data-title="Kitchen Layout"
           >
-            <img src="kitchen-layout.png" loading="lazy" alt="Kitchen layout" />
+            <img src="kitchen-layout.webp" loading="lazy" alt="Kitchen layout" />
             <div className="cap">
               <span className="tag">Plan · AutoCAD</span>Kitchen Layout
             </div>
@@ -1516,7 +1516,7 @@ export default function App() {
             data-title="Kitchen Elevation"
           >
             <img
-              src="kitchen-elevation.png"
+              src="kitchen-elevation.webp"
               loading="lazy"
               alt="Kitchen elevation"
             />
@@ -1530,7 +1530,7 @@ export default function App() {
             data-title="Kitchen · Isometric"
           >
             <img
-              src="kitchen-isometric-view.png"
+              src="kitchen-isometric-view.webp"
               loading="lazy"
               alt="Kitchen isometric"
             />
@@ -1544,7 +1544,7 @@ export default function App() {
             data-title="Kitchen · Perspective"
           >
             <img
-              src="kitchen-perspective.png"
+              src="kitchen-perspective.webp"
               loading="lazy"
               alt="Kitchen perspective"
             />
@@ -1558,7 +1558,7 @@ export default function App() {
             data-title="Kitchen · Isometric Alt"
           >
             <img
-              src="kitchen-isometric.png"
+              src="kitchen-isometric.webp"
               loading="lazy"
               alt="Kitchen isometric alt"
             />
@@ -1572,7 +1572,7 @@ export default function App() {
             data-title="Modular Kitchen Layout"
           >
             <img
-              src="modular-kitchen-layout.png"
+              src="modular-kitchen-layout.webp"
               loading="lazy"
               alt="Modular kitchen layout"
             />
@@ -1586,7 +1586,7 @@ export default function App() {
             data-lightbox="tv-unit.png"
             data-title="TV Unit · Elevation"
           >
-            <img src="tv-unit.png" loading="lazy" alt="TV unit" />
+            <img src="tv-unit.webp" loading="lazy" alt="TV unit" />
             <div className="cap">
               <span className="tag">Joinery · AutoCAD</span>TV Unit
             </div>
@@ -1597,7 +1597,7 @@ export default function App() {
             data-title="TV Unit · Isometric"
           >
             <img
-              src="tv-unit-isometric.png"
+              src="tv-unit-isometric.webp"
               loading="lazy"
               alt="TV unit isometric"
             />
@@ -1610,7 +1610,7 @@ export default function App() {
             data-lightbox="wardrobe.png"
             data-title="Wardrobe"
           >
-            <img src="wardrobe.png" loading="lazy" alt="Wardrobe" />
+            <img src="wardrobe.webp" loading="lazy" alt="Wardrobe" />
             <div className="cap">
               <span className="tag">Joinery · AutoCAD</span>Wardrobe
             </div>
@@ -1620,7 +1620,7 @@ export default function App() {
             data-lightbox="wardrobe1.png"
             data-title="Wardrobe · Variant"
           >
-            <img src="wardrobe1.png" loading="lazy" alt="Wardrobe variant" />
+            <img src="wardrobe1.webp" loading="lazy" alt="Wardrobe variant" />
             <div className="cap">
               <span className="tag">Joinery · AutoCAD</span>Wardrobe · Variant
             </div>
@@ -1631,7 +1631,7 @@ export default function App() {
             data-title="Wardrobe · Detail"
           >
             <img
-              src="wardrobe-variant.png"
+              src="wardrobe-variant.webp"
               loading="lazy"
               alt="Wardrobe detail"
             />
@@ -1644,7 +1644,7 @@ export default function App() {
             data-lightbox="2d-sofa.png"
             data-title="Sofa · 2D Drawing"
           >
-            <img src="2d-sofa.png" loading="lazy" alt="2D sofa" />
+            <img src="2d-sofa.webp" loading="lazy" alt="2D sofa" />
             <div className="cap">
               <span className="tag">2D · AutoCAD</span>Sofa Drawing
             </div>
@@ -1655,7 +1655,7 @@ export default function App() {
             data-title="Single Sofa · Isometric"
           >
             <img
-              src="isometric-single-sofa.png"
+              src="isometric-single-sofa.webp"
               loading="lazy"
               alt="Sofa isometric"
             />
@@ -1669,7 +1669,7 @@ export default function App() {
             data-lightbox="l-shaped-stair.png"
             data-title="L-Shaped Staircase"
           >
-            <img src="l-shaped-stair.png" loading="lazy" alt="L-shaped stair" />
+            <img src="l-shaped-stair.webp" loading="lazy" alt="L-shaped stair" />
             <div className="cap">
               <span className="tag">Detail · AutoCAD</span>L-Shaped Stair
             </div>
@@ -1680,7 +1680,7 @@ export default function App() {
             data-title="U-Shaped Staircase"
           >
             <img
-              src="u-shaped-stair-case.png"
+              src="u-shaped-stair-case.webp"
               loading="lazy"
               alt="U-shaped stair"
             />
@@ -1694,7 +1694,7 @@ export default function App() {
             data-title="Stairs — Plan &amp; Elevation"
           >
             <img
-              src="stairs-plan-front-elevation.png"
+              src="stairs-plan-front-elevation.webp"
               loading="lazy"
               alt="Stairs plan and elevation"
             />
@@ -1709,7 +1709,7 @@ export default function App() {
             data-title="False Ceiling Design"
           >
             <img
-              src="false-ceiling-design.png"
+              src="false-ceiling-design.webp"
               loading="lazy"
               alt="False ceiling design"
             />
@@ -1723,7 +1723,7 @@ export default function App() {
             data-title="Polar Ceiling Design"
           >
             <img
-              src="polar-design.png"
+              src="polar-design.webp"
               loading="lazy"
               alt="Polar ceiling design"
             />
@@ -1737,7 +1737,7 @@ export default function App() {
             data-title="Temple Elevation"
           >
             <img
-              src="temple-elevation.png"
+              src="temple-elevation.webp"
               loading="lazy"
               alt="Temple elevation"
             />
@@ -1750,7 +1750,7 @@ export default function App() {
             data-lightbox="door.png"
             data-title="Door Detail"
           >
-            <img src="door.png" loading="lazy" alt="Door detail" />
+            <img src="door.webp" loading="lazy" alt="Door detail" />
             <div className="cap"><span className="tag">Detail · AutoCAD</span>Door</div>
           </div>
           <div
@@ -1758,7 +1758,7 @@ export default function App() {
             data-lightbox="lamp.png"
             data-title="Lamp Study"
           >
-            <img src="lamp.png" loading="lazy" alt="Lamp drawing" />
+            <img src="lamp.webp" loading="lazy" alt="Lamp drawing" />
             <div className="cap"><span className="tag">Detail · AutoCAD</span>Lamp</div>
           </div>
           <div
@@ -1766,7 +1766,7 @@ export default function App() {
             data-lightbox="table.png"
             data-title="Table Drawing"
           >
-            <img src="table.png" loading="lazy" alt="Table drawing" />
+            <img src="table.webp" loading="lazy" alt="Table drawing" />
             <div className="cap">
               <span className="tag">Detail · AutoCAD</span>Table
             </div>
@@ -1778,7 +1778,7 @@ export default function App() {
             data-title="Showroom Layout"
           >
             <img
-              src="showroom-layout.png"
+              src="showroom-layout.webp"
               loading="lazy"
               alt="Showroom layout"
             />
@@ -1792,7 +1792,7 @@ export default function App() {
             data-title="Showroom Elevation"
           >
             <img
-              src="showroom-elevation.png"
+              src="showroom-elevation.webp"
               loading="lazy"
               alt="Showroom elevation"
             />
@@ -1806,7 +1806,7 @@ export default function App() {
             data-title="Showroom Front Elevation"
           >
             <img
-              src="showroom-front-elevation.png"
+              src="showroom-front-elevation.webp"
               loading="lazy"
               alt="Showroom front elevation"
             />
@@ -1820,7 +1820,7 @@ export default function App() {
             data-title="Showroom — Electrical &amp; Ceiling"
           >
             <img
-              src="showroom-electric-and-falsa-ceilling.png"
+              src="showroom-electric-and-falsa-ceilling.webp"
               loading="lazy"
               alt="Showroom electrical ceiling"
             />
@@ -1835,7 +1835,7 @@ export default function App() {
             data-title="Hospital · Ground Floor Plan"
           >
             <img
-              src="hospital-layout.png"
+              src="hospital-layout.webp"
               loading="lazy"
               alt="Hospital ground floor"
             />
@@ -1849,7 +1849,7 @@ export default function App() {
             data-title="Hospital · Second Floor Plan"
           >
             <img
-              src="hospital-second-floor.png"
+              src="hospital-second-floor.webp"
               loading="lazy"
               alt="Hospital second floor"
             />
@@ -1863,7 +1863,7 @@ export default function App() {
             data-title="Hospital · Electrical Symbols"
           >
             <img
-              src="electric-symbols-hospital.png"
+              src="electric-symbols-hospital.webp"
               loading="lazy"
               alt="Hospital electrical symbols"
             />
@@ -1887,7 +1887,7 @@ export default function App() {
       <div className="persona-grid reveal">
         <div className="persona-img">
           <img
-            src="shilpi-sharma-interior-designer-lucknow.jpeg"
+            src="shilpi-sharma-interior-designer-lucknow.webp"
             alt="Shilpi Sharma, interior designer based in Lucknow, India"
             loading="lazy"
           />
