@@ -1,3 +1,9 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
 # Personal notes (not for the public repo)
 About me.md
 thedesignfairy.in.txt

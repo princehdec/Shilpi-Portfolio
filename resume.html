@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shilpi Sharma — Resume | Interior Designer in Lucknow</title>
+  <meta name="description" content="Resume of Shilpi Sharma — interior designer based in Lucknow, India. M.Voc in Interior Design, skilled in AutoCAD, SketchUp, 3ds Max, V-Ray, and Revit." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      font-family: 'Inter', sans-serif;
+      color: #1f1d1b;
+      font-size: 9pt;
+      line-height: 1.4;
+    }
+    .resume-container {
+      width: 210mm;
+      height: 297mm;
+      padding: 14mm 14mm 12mm 14mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .header {
+      border-bottom: 1.5px solid #e5ddd2;
+      padding-bottom: 3.5mm;
+      margin-bottom: 5mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .header-left {
+      flex: 1;
+    }
+    .name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32pt;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      margin: 0;
+      text-transform: uppercase;
+      color: #1f1d1b;
+      line-height: 1.0;
+    }
+    .title {
+      font-family: 'Inter', sans-serif;
+      font-size: 10pt;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: #b08455;
+      margin: 1.5mm 0 0 0;
+    }
+    .header-right {
+      text-align: right;
+      font-size: 7.5pt;
+      color: #6b655d;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+      padding-bottom: 0.5mm;
+    }
+    .main-content {
+      display: flex;
+      gap: 10mm;
+      flex: 1;
+    }
+    .left-col {
+      width: 28%;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5.5mm;
+      border-right: 1px solid #e5ddd2;
+      padding-right: 8mm;
+    }
+    .right-col {
+      width: 72%;
+      display: flex;
+      flex-direction: column;
+      gap: 5mm;
+    }
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #b08455;
+      margin: 0 0 2.5mm 0;
+      border-bottom: 1px solid #e5ddd2;
+      padding-bottom: 0.8mm;
+    }
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .contact-label {
+      font-size: 7pt;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #6b655d;
+      margin-bottom: 0.3mm;
+      font-weight: 600;
+    }
+    .contact-value {
+      font-weight: 500;
+      color: #1f1d1b;
+      font-size: 8.5pt;
+    }
+    .skill-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+    .skill-row {
+      display: flex;
+      flex-direction: column;
+    }
+    .skill-info {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8pt;
+      margin-bottom: 0.8mm;
+      font-weight: 500;
+    }
+    .skill-bar-container {
+      height: 4px;
+      background-color: #e5ddd2;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .skill-bar {
+      height: 100%;
+      background-color: #b08455;
+      border-radius: 2px;
+    }
+    .bullet-list {
+      padding-left: 3.5mm;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5mm;
+    }
+    .bullet-list li {
+      font-size: 8pt;
+      color: #1f1d1b;
+      line-height: 1.35;
+    }
+    .profile-text {
+      font-size: 8.8pt;
+      color: #555555;
+      line-height: 1.45;
+      margin: 0;
+    }
+    .education-list, .experience-list {
+      display: flex;
+      flex-direction: column;
+      gap: 3.5mm;
+    }
+    .education-item, .experience-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.5mm;
+    }
+    .item-title {
+      font-size: 9.5pt;
+      font-weight: 600;
+      color: #1f1d1b;
+    }
+    .item-date {
+      font-size: 8pt;
+      color: #6b655d;
+      font-weight: 500;
+    }
+    .item-subtitle {
+      font-size: 8.5pt;
+      font-weight: 500;
+      color: #b08455;
+      margin-bottom: 1mm;
+    }
+    .item-desc {
+      font-size: 8.2pt;
+      color: #555555;
+      margin: 0;
+      line-height: 1.35;
+    }
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2.8mm;
+    }
+    .project-item {
+      display: flex;
+      flex-direction: column;
+    }
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.5mm;
+    }
+    .project-name {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #1f1d1b;
+    }
+    .project-tech {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #b08455;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .project-desc {
+      font-size: 8.2pt;
+      color: #555555;
+      margin: 0;
+      line-height: 1.35;
+    }
+    .footer {
+      border-top: 1px solid #e5ddd2;
+      padding-top: 2.5mm;
+      display: flex;
+      justify-content: space-between;
+      font-size: 7pt;
+      color: #6b655d;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <div class="header">
+      <div class="header-left">
+        <h1 class="name">Shilpi Sharma</h1>
+        <p class="title">Interior Designer</p>
+      </div>
+      <div class="header-right">
+        Curriculum Vitae &bull; 2026
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="left-col">
+        <div>
+          <h2 class="section-title">Contact</h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+91 7320855955</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">shilpi@thedesignfairy.in</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Portfolio</span>
+              <span class="contact-value">thedesignfairy.in</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Lucknow, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Software</h2>
+          <div class="skill-list">
+            <div class="skill-row">
+              <div class="skill-info">
+                <span>AutoCAD (2D & 3D)</span>
+                <span>92%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar" style="width: 92%;"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span>SketchUp</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar" style="width: 90%;"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span>3ds Max</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar" style="width: 80%;"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span>V-Ray</span>
+                <span>82%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar" style="width: 82%;"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span>Revit</span>
+                <span>72%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar" style="width: 72%;"></div>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-info">
+                <span>Revit MEP</span>
+                <span>72%</span>
+              </div>
+              <div class="skill-bar-container">
+                <div class="skill-bar" style="width: 72%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Core Skills</h2>
+          <ul class="bullet-list">
+            <li>Residential design</li>
+            <li>Commercial design</li>
+            <li>Manual drafting</li>
+            <li>3D visualisation</li>
+            <li>Photorealistic rendering</li>
+            <li>Walkthrough animation</li>
+            <li>Space planning</li>
+            <li>Material & finish selection</li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="section-title">Languages</h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-value">English</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-value">Hindi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <div>
+          <h2 class="section-title">Profile</h2>
+          <p class="profile-text">
+            Detail-oriented interior designer about to complete an M.Voc (MBA-equivalent) in Interior Design. I design residential and commercial interiors that balance function, comfort and a distinct sense of material. Comfortable from the first hand sketch through to photoreal rendering and client-ready walkthroughs.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="section-title">Education</h2>
+          <div class="education-list">
+            <div class="education-item">
+              <div class="item-header">
+                <span class="item-title">M.Voc in Interior Design (MBA-equivalent)</span>
+                <span class="item-date">2024 &mdash; 2026</span>
+              </div>
+              <div class="item-subtitle">Mangalayatan University</div>
+              <p class="item-desc">
+                Covering space planning, technical drawing, 3D modelling, materials, services (plumbing & electrical layouts), and project management. Final Semester (graduating in ~2 months).
+              </p>
+            </div>
+            <div class="education-item">
+              <div class="item-header">
+                <span class="item-title">Diploma in Interior Design</span>
+                <span class="item-date">Completed</span>
+              </div>
+              <div class="item-subtitle">Mangalayatan University (Certificate on File)</div>
+              <p class="item-desc">
+                Foundation training in architectural drafting, 3D modelling, rendering and material science.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Experience</h2>
+          <div class="experience-list">
+            <div class="experience-item">
+              <div class="item-header">
+                <span class="item-title">3D Layout Modeler</span>
+                <span class="item-date">2 Months</span>
+              </div>
+              <div class="item-subtitle">Vastu Srajan</div>
+              <p class="item-desc">
+                Completed 3D modeling of layouts, translating 2D floor plans and design concepts into highly accurate 3D spatial models.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="project-list">
+            <div class="project-item">
+              <div class="project-header">
+                <span class="project-name">The Fluted Retreat &mdash; Master Bedroom</span>
+                <span class="project-tech">3ds Max + V-Ray</span>
+              </div>
+              <p class="project-desc">
+                A warm modern master suite with fluted panelling, integrated lighting and a moody, layered material palette.
+              </p>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <span class="project-name">Modern Modular Kitchen</span>
+                <span class="project-tech">SketchUp + V-Ray</span>
+              </div>
+              <p class="project-desc">
+                Full modular kitchen design with optimised workflow, two-tone cabinetry and an integrated breakfast counter.
+              </p>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <span class="project-name">Retail Showroom Concept</span>
+                <span class="project-tech">3ds Max + V-Ray</span>
+              </div>
+              <p class="project-desc">
+                Showroom layout with false-ceiling scheme, feature lighting plan and electric detailing &mdash; designed to highlight product display.
+              </p>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <span class="project-name">Hospital &mdash; Multi-floor Layout</span>
+                <span class="project-tech">AutoCAD</span>
+              </div>
+              <p class="project-desc">
+                Floor plans, zoning and electrical symbol layouts for a multi-floor hospital with attention to circulation and safety compliance.
+              </p>
+            </div>
+            <div class="project-item">
+              <div class="project-header">
+                <span class="project-name">Residential Exterior &amp; Full House</span>
+                <span class="project-tech">SketchUp + V-Ray</span>
+              </div>
+              <p class="project-desc">
+                Complete house design: plans, elevations, stairwells and exterior rendering across multiple floors.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>References and full portfolio available on request</span>
+      <span>thedesignfairy.in</span>
+    </div>
+  </div>
+</body>
+</html>
