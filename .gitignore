@@ -17,4 +17,5 @@ Thumbs.db
 *.bak
 
 Diploma Certificate from institue.pdf
-Shilpi Sharma - Resume.pdf
+/Shilpi Sharma - Resume.pdf
+!public/Shilpi Sharma - Resume.pdf

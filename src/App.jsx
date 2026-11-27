@@ -2841,13 +2841,23 @@ export default function App() {
         </div>
         <div className="timeline reveal">
           <div className="tl-item">
-            <div className="when">April 2026 — Present <span style={{"color":"var(--accent)","fontSize":"0.65rem","letterSpacing":"0.15em","fontWeight":"600","marginLeft":"0.45rem"}}>· Current Role</span></div>
+            <div className="when">July 2026 — Present <span style={{"color":"var(--accent)","fontSize":"0.65rem","letterSpacing":"0.15em","fontWeight":"600","marginLeft":"0.45rem"}}>· Current Role</span></div>
+            <h4>Interior Designer</h4>
+            <div className="where">Deckwood Decor</div>
+            <p>
+              Preparing plans and elevations for interior design work, creating
+              3D models and visualisations to communicate design concepts, and
+              handling space planning and material selection.
+            </p>
+          </div>
+          <div className="tl-item">
+            <div className="when">April 2026 — Present</div>
             <h4>3D Visualiser</h4>
             <div className="where">Vastu Srajan · Lucknow</div>
             <p>
-              Working as a 3D Visualiser at Vastu Srajan, an interior design and
-              architecture firm in Lucknow — producing 3D models, photoreal renders,
-              and design visuals for residential and commercial projects.
+              Translating 2D floor plans and design concepts into accurate 3D
+              spatial models and producing photorealistic renders and visual
+              materials for residential and commercial interiors.
             </p>
           </div>
           <div className="tl-item">
