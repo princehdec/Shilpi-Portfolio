@@ -817,6 +817,261 @@ export default function App() {
               <span className="tag">Bedroom · SketchUp</span>Suite with Lounge
             </div>
           </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="charcoal-bedroom-lounge-render.webp"
+            data-title="Charcoal Suite · Bedroom &amp; Study"
+          >
+            <img
+              src="charcoal-bedroom-lounge-render.webp"
+              loading="lazy"
+              alt="Charcoal bedroom with accent lounge chairs and study desk"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Charcoal Suite
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="charcoal-bedroom-top-plan-render.webp"
+            data-title="Charcoal Suite · Top-Down Plan View"
+          >
+            <img
+              src="charcoal-bedroom-top-plan-render.webp"
+              loading="lazy"
+              alt="Top-down rendered layout of charcoal bedroom suite"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Bedroom Top View
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="neoclassical-panelled-bedroom-render.webp"
+            data-title="Neo-Classical Panelled Master Bedroom"
+          >
+            <img
+              src="neoclassical-panelled-bedroom-render.webp"
+              loading="lazy"
+              alt="Neo-classical panelled master bedroom with botanical artwork"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Neo-Classical Suite
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="terracotta-suite-bedroom-lounge-render.webp"
+            data-title="Master Suite &amp; Terracotta Lounge · V-Ray"
+          >
+            <img
+              src="terracotta-suite-bedroom-lounge-render.webp"
+              loading="lazy"
+              alt="Rendered bedroom suite with terracotta lounge sofa and timber screen"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Suite &amp; Lounge · V-Ray
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="warm-minimal-bedroom-bay-seat.webp"
+            data-title="Minimalist Warm Suite with Bay Window Seat"
+          >
+            <img
+              src="warm-minimal-bedroom-bay-seat.webp"
+              loading="lazy"
+              alt="Minimalist warm bedroom with arched bay window seat and cove ceiling"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Minimalist Bay Suite
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="sage-study-bedroom-window-seat.webp"
+            data-title="Sage Bedroom · Bay Seat &amp; Study Desk"
+          >
+            <img
+              src="sage-study-bedroom-window-seat.webp"
+              loading="lazy"
+              alt="Sage bedroom with upholstered bay window seat, wardrobe and study desk"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Sage Bay Seat &amp; Study
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="sage-study-bedroom-vanity-tv.webp"
+            data-title="Sage Bedroom · Floating TV &amp; Vanity Mirror"
+          >
+            <img
+              src="sage-study-bedroom-vanity-tv.webp"
+              loading="lazy"
+              alt="Sage bedroom wall with floating TV console, backlit arched mirror and desk"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Sage Vanity &amp; Study
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="sage-study-bedroom-curtain-view.webp"
+            data-title="Sage Bedroom · Window Seating &amp; Storage"
+          >
+            <img
+              src="sage-study-bedroom-curtain-view.webp"
+              loading="lazy"
+              alt="Sage bedroom window seating with olive curtains and built-in drawers"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Sage Window Storage
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="sage-study-bedroom-open-wardrobe.webp"
+            data-title="Sage Bedroom · Open Wardrobe Detail"
+          >
+            <img
+              src="sage-study-bedroom-open-wardrobe.webp"
+              loading="lazy"
+              alt="Sage bedroom open wardrobe shelving next to window seat"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Sage Open Wardrobe
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="sage-wave-cove-master-bedroom.webp"
+            data-title="Sage &amp; Walnut Master Bedroom · Wave Cove Light"
+          >
+            <img
+              src="sage-wave-cove-master-bedroom.webp"
+              loading="lazy"
+              alt="Master bedroom with sage wardrobe and warm wave accent lighting"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Wave Cove Bedroom
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="olive-bedroom-glass-wardrobe.webp"
+            data-title="Olive Accent Bedroom · Fluted Glass Wardrobe"
+          >
+            <img
+              src="olive-bedroom-glass-wardrobe.webp"
+              loading="lazy"
+              alt="Olive-green accent bedroom with timber doors and glass-front wardrobe"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Olive Accent Suite
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="olive-bedroom-curved-ceiling.webp"
+            data-title="Olive Accent Bedroom · Curved Cove Ceiling"
+          >
+            <img
+              src="olive-bedroom-curved-ceiling.webp"
+              loading="lazy"
+              alt="Olive bedroom featuring curved cove ceiling and wardrobe elevation"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Olive Curved Cove
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="olive-bedroom-gallery-wall.webp"
+            data-title="Olive Accent Bedroom · Gallery Headboard Wall"
+          >
+            <img
+              src="olive-bedroom-gallery-wall.webp"
+              loading="lazy"
+              alt="Front view of olive accent bedroom with framed gallery wall"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Olive Gallery Wall
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="olive-bedroom-lit-wardrobe-tv.webp"
+            data-title="Olive Suite · Illuminated Glass Wardrobe &amp; TV"
+          >
+            <img
+              src="olive-bedroom-lit-wardrobe-tv.webp"
+              loading="lazy"
+              alt="Backlit glass wardrobe and floating TV unit in olive suite"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Illuminated Wardrobe
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="blush-taupe-bedroom-front.webp"
+            data-title="Blush Taupe Master Bedroom · Full-Height Wardrobe"
+          >
+            <img
+              src="blush-taupe-bedroom-front.webp"
+              loading="lazy"
+              alt="Blush taupe upholstered headboard bedroom with full-height wardrobe"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Blush Taupe Suite
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="blush-taupe-bedroom-side-view.webp"
+            data-title="Blush Taupe Master Bedroom · Wardrobe &amp; Vanity"
+          >
+            <img
+              src="blush-taupe-bedroom-side-view.webp"
+              loading="lazy"
+              alt="Side view of blush taupe bedroom showing wardrobe and mirror"
+            />
+            <div className="cap">
+              <span className="tag">Bedroom · V-Ray</span>Taupe Suite · Side View
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="bedroom"
+            data-lightbox="curved-walnut-cream-wardrobe.webp"
+            data-title="Curved Walnut &amp; Cream Wardrobe Unit"
+          >
+            <img
+              src="curved-walnut-cream-wardrobe.webp"
+              loading="lazy"
+              alt="Custom wardrobe unit with curved walnut corner and backlit display niche"
+            />
+            <div className="cap">
+              <span className="tag">Joinery · V-Ray</span>Curved Wardrobe Unit
+            </div>
+          </div>
 
           {/*  LIVING  */}
           <div
@@ -905,6 +1160,246 @@ export default function App() {
               <span className="tag">Ceiling · SketchUp</span>False Ceiling Detail
             </div>
           </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="warm-travertine-foyer-console.webp"
+            data-title="Foyer Lobby · Backlit Console &amp; Sconces"
+          >
+            <img
+              src="warm-travertine-foyer-console.webp"
+              loading="lazy"
+              alt="Foyer console with warm backlit vertical panels and wall sconces"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Backlit Foyer Console
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="charcoal-corridor-chandelier-foyer.webp"
+            data-title="Charcoal Textured Foyer &amp; Crystal Chandelier"
+          >
+            <img
+              src="charcoal-corridor-chandelier-foyer.webp"
+              loading="lazy"
+              alt="Dark textured corridor foyer with chandelier and patterned tile rug"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Charcoal Foyer
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="crescent-console-foyer-entry.webp"
+            data-title="Entry Foyer · Crescent Console &amp; Artwork"
+          >
+            <img
+              src="crescent-console-foyer-entry.webp"
+              loading="lazy"
+              alt="Entry foyer with sculptural crescent console and framed artwork"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Crescent Foyer
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="curved-floating-tv-vanity-unit.webp"
+            data-title="Floating Fluted TV Console &amp; Illuminated Mirror"
+          >
+            <img
+              src="curved-floating-tv-vanity-unit.webp"
+              loading="lazy"
+              alt="Floating fluted TV console paired with backlit vanity mirror"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Fluted TV &amp; Vanity
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="open-plan-terracotta-jaali-living.webp"
+            data-title="Open-Plan Living &amp; Terracotta Jaali Partition"
+          >
+            <img
+              src="open-plan-terracotta-jaali-living.webp"
+              loading="lazy"
+              alt="Open-plan living room and kitchen separated by terracotta jaali screen"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Jaali Partition Living
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="curved-boucle-sofa-arch-wall.webp"
+            data-title="Lounge Seating · Backlit Arch Accent Wall"
+          >
+            <img
+              src="curved-boucle-sofa-arch-wall.webp"
+              loading="lazy"
+              alt="Curved bouclé sofa against warm backlit arch panels"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Arch Wall Lounge
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="open-kitchen-living-full-elevation.webp"
+            data-title="Open Kitchen &amp; Lounge · Full Elevation"
+          >
+            <img
+              src="open-kitchen-living-full-elevation.webp"
+              loading="lazy"
+              alt="Full elevation of open kitchen and curved lounge seating"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Open Plan Elevation
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="dining-to-lounge-jaali-view.webp"
+            data-title="Dining &amp; Living Vista Through Terracotta Screen"
+          >
+            <img
+              src="dining-to-lounge-jaali-view.webp"
+              loading="lazy"
+              alt="Dining room looking toward lounge and kitchen past terracotta screen"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Dining to Lounge Vista
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="warm-arch-dining-nook.webp"
+            data-title="Dining Area · Warm Backlit Arch Panels"
+          >
+            <img
+              src="warm-arch-dining-nook.webp"
+              loading="lazy"
+              alt="Dining table framed by backlit arch panelling and timber doors"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Warm Arch Dining
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="neutral-arch-dining-front.webp"
+            data-title="Dining Room · Minimalist Arched Wall"
+          >
+            <img
+              src="neutral-arch-dining-front.webp"
+              loading="lazy"
+              alt="Neutral daylight view of dining room with arched wall panelling"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Neutral Arch Dining
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="neutral-open-plan-living-kitchen.webp"
+            data-title="Open Living &amp; Kitchen · Neutral Daylight Palette"
+          >
+            <img
+              src="neutral-open-plan-living-kitchen.webp"
+              loading="lazy"
+              alt="Daylight open-plan living and kitchen render in neutral tones"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Neutral Open Plan
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="neutral-boucle-lounge-jaali.webp"
+            data-title="Bouclé Lounge &amp; Perforated Screen · Daylight"
+          >
+            <img
+              src="neutral-boucle-lounge-jaali.webp"
+              loading="lazy"
+              alt="Daylight lounge with curved bouclé sofa and terracotta screen"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Daylight Lounge
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="neutral-dining-perspective.webp"
+            data-title="Dining Table · Side Perspective"
+          >
+            <img
+              src="neutral-dining-perspective.webp"
+              loading="lazy"
+              alt="Angled perspective of minimalist dining room"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Dining Perspective
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="open-plan-sketchup-wide-model.webp"
+            data-title="Open Living &amp; Kitchen · SketchUp 3D Model"
+          >
+            <img
+              src="open-plan-sketchup-wide-model.webp"
+              loading="lazy"
+              alt="SketchUp 3D model of open living and kitchen before rendering"
+            />
+            <div className="cap">
+              <span className="tag">Living · SketchUp</span>Open Plan · SketchUp
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="open-plan-sketchup-angle-model.webp"
+            data-title="Open Living &amp; Utility · SketchUp Model"
+          >
+            <img
+              src="open-plan-sketchup-angle-model.webp"
+              loading="lazy"
+              alt="SketchUp 3D viewport of living area and terracotta partition"
+            />
+            <div className="cap">
+              <span className="tag">Living · SketchUp</span>Living &amp; Jaali · Model
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="living"
+            data-lightbox="marble-brass-pooja-mandir-render.webp"
+            data-title="Ornate Marble &amp; Brass Pooja Mandir"
+          >
+            <img
+              src="marble-brass-pooja-mandir-render.webp"
+              loading="lazy"
+              alt="Photorealistic pooja mandir render with marble backdrop and brass accents"
+            />
+            <div className="cap">
+              <span className="tag">Living · V-Ray</span>Pooja Mandir Render
+            </div>
+          </div>
 
           {/*  KITCHENS  */}
           <div
@@ -980,6 +1475,126 @@ export default function App() {
             />
             <div className="cap">
               <span className="tag">Kitchen · SketchUp</span>Process Shot
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="slate-blue-island-kitchen-render.webp"
+            data-title="Slate Blue Island Kitchen · V-Ray"
+          >
+            <img
+              src="slate-blue-island-kitchen-render.webp"
+              loading="lazy"
+              alt="Slate blue modular kitchen with central island and backlit shelves"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Slate Blue Island Kitchen
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="olive-green-island-kitchen-render.webp"
+            data-title="Olive Green &amp; Glass-Display Island Kitchen"
+          >
+            <img
+              src="olive-green-island-kitchen-render.webp"
+              loading="lazy"
+              alt="Olive green modular kitchen with dark marble island and glass cabinetry"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Olive Island Kitchen
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="ivory-l-shaped-modular-kitchen.webp"
+            data-title="Ivory &amp; Marble L-Shaped Modular Kitchen"
+          >
+            <img
+              src="ivory-l-shaped-modular-kitchen.webp"
+              loading="lazy"
+              alt="Ivory L-shaped modular kitchen with marble backsplash and bar seating"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Ivory Modular Kitchen
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="taupe-curved-island-kitchen.webp"
+            data-title="Taupe Modular Kitchen &amp; Curved Breakfast Bar"
+          >
+            <img
+              src="taupe-curved-island-kitchen.webp"
+              loading="lazy"
+              alt="Taupe modular kitchen with curved breakfast island and timber slats"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Taupe Curved Kitchen
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="sage-fluted-breakfast-island.webp"
+            data-title="Sage Fluted Breakfast Counter · Two Views"
+          >
+            <img
+              src="sage-fluted-breakfast-island.webp"
+              loading="lazy"
+              alt="Sage green fluted breakfast counter study in two elevations"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Sage Fluted Counter
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="curved-taupe-bar-counter-side.webp"
+            data-title="Curved Taupe Bar Island · Side Elevation"
+          >
+            <img
+              src="curved-taupe-bar-counter-side.webp"
+              loading="lazy"
+              alt="Side elevation of curved taupe breakfast bar counter with stools"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Curved Bar Island
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="fluted-taupe-bar-stools-view.webp"
+            data-title="Fluted Breakfast Counter &amp; Bar Stools"
+          >
+            <img
+              src="fluted-taupe-bar-stools-view.webp"
+              loading="lazy"
+              alt="Fluted breakfast counter with upholstered bar stools and under-lit base"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Fluted Bar Seating
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="kitchen"
+            data-lightbox="minimal-taupe-island-front.webp"
+            data-title="Minimalist Taupe Island · Front View"
+          >
+            <img
+              src="minimal-taupe-island-front.webp"
+              loading="lazy"
+              alt="Front elevation of minimalist taupe kitchen island with toe-kick lighting"
+            />
+            <div className="cap">
+              <span className="tag">Kitchen · V-Ray</span>Minimalist Bar Island
             </div>
           </div>
 
@@ -1082,6 +1697,141 @@ export default function App() {
             />
             <div className="cap">
               <span className="tag">Commercial · SketchUp</span>Site Context
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-nails-room-front.webp"
+            data-title="Makeup Studio · Nails Room"
+          >
+            <img
+              src="beauty-studio-nails-room-front.webp"
+              loading="lazy"
+              alt="Nails studio room with backlit arch, marble manicure table and polish display"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Nails Studio
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-nails-room-arch.webp"
+            data-title="Makeup Studio · Nails Bar Arch"
+          >
+            <img
+              src="beauty-studio-nails-room-arch.webp"
+              loading="lazy"
+              alt="Alternate angle of nails studio showing arched polish display wall"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Nails Bar · Alt View
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-spa-treatment-room.webp"
+            data-title="Makeup Studio · Spa &amp; Treatment Room"
+          >
+            <img
+              src="beauty-studio-spa-treatment-room.webp"
+              loading="lazy"
+              alt="Spa treatment room with five treatment beds, woven pendants and botanical art"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Spa Treatment Room
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-hair-styling-salon.webp"
+            data-title="Makeup Studio · Hair Styling Zone"
+          >
+            <img
+              src="beauty-studio-hair-styling-salon.webp"
+              loading="lazy"
+              alt="Hair styling salon with backlit arched mirrors and salon chairs"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Hair Styling Salon
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-makeup-room-vanities.webp"
+            data-title="Makeup Studio · Vanity Stations"
+          >
+            <img
+              src="beauty-studio-makeup-room-vanities.webp"
+              loading="lazy"
+              alt="Makeup studio lined with illuminated vanity stations and hanging greenery"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Makeup Vanity Room
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-academy-theory-room.webp"
+            data-title="Makeup Academy · Theory Classroom"
+          >
+            <img
+              src="beauty-studio-academy-theory-room.webp"
+              loading="lazy"
+              alt="Makeup academy theory room with presentation screen and student desks"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Academy Theory Room
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-academy-lecture-view.webp"
+            data-title="Makeup Academy · Lecture Wall View"
+          >
+            <img
+              src="beauty-studio-academy-lecture-view.webp"
+              loading="lazy"
+              alt="Lecture wall inside makeup academy showing colour theory display"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Academy Lecture View
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="beauty-studio-academy-classroom-angle.webp"
+            data-title="Makeup Academy · Classroom Perspective"
+          >
+            <img
+              src="beauty-studio-academy-classroom-angle.webp"
+              loading="lazy"
+              alt="Side perspective of makeup academy classroom and backlit display shelves"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · V-Ray</span>Academy Perspective
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="commercial"
+            data-lightbox="chi-tha-visto-mood-board.webp"
+            data-title="Chi Tha Visto — Material &amp; Mood Board"
+          >
+            <img
+              src="chi-tha-visto-mood-board.webp"
+              loading="lazy"
+              alt="Interior mood board and material palette for Chi Tha Visto café"
+            />
+            <div className="cap">
+              <span className="tag">Commercial · Drawing</span>Chi Tha Visto Mood Board
             </div>
           </div>
 
@@ -1190,6 +1940,66 @@ export default function App() {
             />
             <div className="cap">
               <span className="tag">Architecture · Drawing</span>Isometric Study
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="architecture"
+            data-lightbox="classical-arched-villa-exterior.webp"
+            data-title="Double-Height Arched Villa Exterior"
+          >
+            <img
+              src="classical-arched-villa-exterior.webp"
+              loading="lazy"
+              alt="Classical two-storey villa facade with double-height arched window"
+            />
+            <div className="cap">
+              <span className="tag">Architecture · V-Ray</span>Arched Villa Facade
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="architecture"
+            data-lightbox="twilight-arched-villa-facade.webp"
+            data-title="Neo-Classical Arched Residence · Dusk View"
+          >
+            <img
+              src="twilight-arched-villa-facade.webp"
+              loading="lazy"
+              alt="Twilight exterior render of neo-classical villa with warm architectural lighting"
+            />
+            <div className="cap">
+              <span className="tag">Architecture · V-Ray</span>Twilight Villa Exterior
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="architecture"
+            data-lightbox="urban-timber-clad-residence.webp"
+            data-title="Four-Storey Urban Residence · Timber Louvers"
+          >
+            <img
+              src="urban-timber-clad-residence.webp"
+              loading="lazy"
+              alt="Four-storey narrow-lot urban house with timber cladding and glass balconies"
+            />
+            <div className="cap">
+              <span className="tag">Architecture · V-Ray</span>Urban Timber Facade
+            </div>
+          </div>
+          <div
+            className="g-item"
+            data-cat="architecture"
+            data-lightbox="contemporary-corner-villa-dusk.webp"
+            data-title="Contemporary Glass &amp; Stone Villa · Exterior"
+          >
+            <img
+              src="contemporary-corner-villa-dusk.webp"
+              loading="lazy"
+              alt="Contemporary corner residence with cantilevered balconies and landscaped street"
+            />
+            <div className="cap">
+              <span className="tag">Architecture · V-Ray</span>Contemporary Corner Villa
             </div>
           </div>
 
